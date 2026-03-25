@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/habit.css">
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+
+   <nav class="navbar light">
+      <div class="logo">Daily Manager</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="habit.html">Habits</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="note.html">Notes</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+    </nav>
+   
+
+      <section class="habits-section">
+    <h1>Daily Habits</h1>
+    <p class="subtitle">Track your daily routines to build better habits.</p>
+
+    <div class="habit-box">
+        <input id="habit-input" type="text" placeholder="Enter a new habit (e.g., Drink water)">
+        <button id="add-habit-btn">Add Habit</button>
+    </div>
+    <div class="habit-content">
+  <table id="habits-table">
+    <thead>
+      <tr>
+        <th>Habit</th>
+        <th>Mon</th>
+        <th>Tue</th>
+        <th>Wed</th>
+        <th>Thu</th>
+        <th>Fri</th>
+        <th>Sat</th>
+        <th>Sun</th>
+        <th>%</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody id="habits-list"><h2>Daily Habits List</h2></tbody>
+  </table>
+</div> 
+</section>
+
+     <script src="javascript/habit.js"></script>
+  <script src="javascript/global.js"></script>
+</body>
+</html>

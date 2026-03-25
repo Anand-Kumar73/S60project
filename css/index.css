@@ -1,0 +1,23 @@
+#header{
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  justify-content: space-evenly;
+}
+.card h3{
+  font-size: 30px;
+}
+
+.fade-in{
+  width: 100%;
+}
+
+.card p{
+  font-size: 70px;
+}
+.card{
+  width: 30%;
+  height: 250px;
+  box-shadow: 0px -2px 3px 2px rgb(192, 156, 196);
+}
+
